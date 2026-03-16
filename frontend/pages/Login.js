@@ -74,6 +74,14 @@ export default function Login({ navigation }) {
         >
           Login
         </Button>
+
+        <Button 
+        mode="text"
+        onPress={() => navigation.navigate("register")}
+        >
+        Create new account
+        </Button>
+
       </View>
     </View>
   );

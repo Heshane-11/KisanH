@@ -1,4 +1,4 @@
-const baseURL = "http://localhost:8000/fci/";
+const baseURL = "https://kisanh.onrender.com/fci/";
 
 
 export const userURL = baseURL + "users/"

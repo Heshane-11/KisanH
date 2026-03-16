@@ -1,2 +1,30 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
 /Fci/.env
-/Fci_App/migrations
+
+# Django
+db.sqlite3
+staticfiles/
+media/
+
+# Migrations
+/Fci_App/migrations/
+
+# Node / Frontend
+node_modules/
+.expo/
+web-build/
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

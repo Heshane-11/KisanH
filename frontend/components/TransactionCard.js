@@ -87,9 +87,24 @@ const TransactionCard = ({ deal, statusColor, statusDisplay }) => {
   const [currId, setCurrId] = useState("");
   const [dealerType, setDealerType] = useState("");
 
-  const handlePayment = () => {
-    // Linking.openURL(https://buy.stripe.com/test_8wM00fc0BbuD7iE5kp);
-  };
+  const handlePayment = async () => {
+  try {
+    const response = await transactionUpdater({
+      id: id,
+      dealer: dealer.id,
+      farmer: farmer.id,
+      crop_register: crop_register.id,
+      price: price,
+      status: "payment_done",
+      created_at: created_at,
+    });
+
+    console.log("Payment successful", response);
+    setOpen(false);
+  } catch (error) {
+    console.log("Payment error", error);
+  }
+};
 
   //   const handleAccept = async (farmer, id, msp) => {
   //     // const currDealer= await AsyncStorage.getItem("Id");
